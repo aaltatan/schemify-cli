@@ -77,3 +77,7 @@ vhs docs/demo/generate.tape && vhs docs/demo/fill.tape && vhs docs/demo/list.tap
 
 After changing `generators.py` or `validators.py`, run `pnpm sync && pnpm check`
 in [the schemify editor](https://github.com/aaltatan/schemify) so it stays in step.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

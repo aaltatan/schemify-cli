@@ -83,3 +83,7 @@ vhs docs/demo/generate.tape && vhs docs/demo/fill.tape && vhs docs/demo/list.tap
 
 Push a `v*` tag. The release workflow builds the package, publishes it to PyPI with
 trusted publishing, and creates a GitHub release.
+
+## License
+
+MIT, see [LICENSE](https://github.com/aaltatan/schemify-cli/blob/main/LICENSE).

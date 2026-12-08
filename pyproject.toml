@@ -1,8 +1,10 @@
 [project]
 name = "schemify-cli"
-version = "0.5.1"
+version = "0.5.2"
 description = "Build JSON Schemas interactively, and fill JSON data from them, from the command line."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "aaltatan", email = "a.altatan@gmail.com" }
 ]
